@@ -1,3 +1,14 @@
+# Environment variables
+backend/config/.env
+.env
+.env.local
+*.local
+
+# Dependencies
+node_modules
+backend/node_modules/
+frontend/node_modules/
+
 # Logs
 logs
 *.log
@@ -7,12 +18,11 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Build
 dist
 dist-ssr
-*.local
-
-.env
+build
+frontend/dist/
 
 # Editor directories and files
 .vscode/*
@@ -24,3 +34,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# OS files
+Thumbs.db
+
+# Testing
+coverage/
